@@ -1,6 +1,7 @@
 # ThallysBraz - Java
 
-<div style="display: flex; align-items: flex-start;"><img src="https://techstack-generator.vercel.app/java-icon.svg" alt="icon" align="left" width="100" /></div>
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" align="left" width="100" />
 
 Atividades feitas em sala de aula da matéria Programação Orientada a Objetos II, em Java com o Professor Thallys Silva Braz.
 
